@@ -8,9 +8,9 @@
 ᅠᅠ
 
 
-* To get started with this app, click [here](https://github.com/Cyberdroid1/ModernFlyouts/wiki/Setup) to get to the setup process.
+* To get started with this app, click [here](https://github.com/ShankarBUS/ModernFlyouts/wiki/Setup) to get to the setup process.
 
-* Or, click [here](https://github.com/Cyberdroid1/ModernFlyouts/wiki/Setup) to see how to get to the settings menu and what means what.
+* Or, click [here](https://github.com/ShankarBUS/ModernFlyouts/wiki/Setup) to see how to get to the settings menu and what means what.
 
 ᅠᅠ
 ᅠᅠ
