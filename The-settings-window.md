@@ -40,7 +40,7 @@ This page offers ways to customize the appearance of the flyout through various 
 
 * Tray icon color mode : This allows for either going for the default blue icon on system tray or the theme-aware black/white icon.
 
-Flyout timeout (ms) : Allows for changing the duration the flyout appears when you have triggered/opened it. Proceed with caution for this setting. The recommended value for this setting is the default one. (1000ms = 1 second, just in case 😉)
+* Flyout timeout (ms) : Allows for changing the duration the flyout appears when you have triggered/opened it. Proceed with caution for this setting. The recommended value for this setting is the default one. (1000ms = 1 second, just in case 😉)
 
 ## Flyout modules page
 Each page in this section includes specialized settings for every flyout. It might happen that some pages might be empty. Do not worry about that. We are still thinking and experimenting with things to give you the best experience. Each page offers to enable/disable that particular flyout on the top of that particular page.
