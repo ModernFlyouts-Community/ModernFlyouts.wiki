@@ -24,7 +24,7 @@ This page offers "general" settings for the app. (Some settings will be describe
 
 * Flyout default position: This lets you choose the default position for the flyouts to appear. 
 
-**Warning -  Do not play with flyout default position setting as setting incorrect and extreme values will render the flyout out of the display and no way to recover it. Keep values of preferably less than 50% of your display resolution, or less than 500,500.**
+* **Warning -  Do not play with flyout default position setting as setting incorrect and extreme values will render the flyout out of the display and no way to recover it. Keep values of preferably less than 50% of your display resolution, or less than 500,500.**
 
 If you have already messed up the location of the app, reinstall the app or clear the app data via settings.
 
