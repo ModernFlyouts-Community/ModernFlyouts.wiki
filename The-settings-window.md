@@ -14,7 +14,7 @@ Oh, so you did not know that this app offers settings? No problem. This page wil
 So you have made it to the Settings window? Good! 
 
 The settings page offers various ways to customize the flyout. Continue reading to get to know the various settings.
-You can change the pages via the side menu, if you don't see the items, click on the 3 lines button on top to open up the menu.
+You can change the pages via the side menu, if you don't see the items, click on the 3 lines button on top-left to open up the menu.
 
 ### General Page
 
