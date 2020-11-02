@@ -5,7 +5,7 @@ Oh, you did not know that this app offers settings? No problem. This page will g
 
 * Double click on the icon of ModernFlyouts located in the system tray. The settings window will open up.
 
-### OR
+###  &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; OR
 
 * Right-click on ModernFlyouts app in the Start Menu. Choose settings. The settings windows will open up.
 
