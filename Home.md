@@ -1,23 +1,15 @@
-# Welcome to the ModernFlyouts wiki! 👋
-ᅠᅠ
+## Welcome to the ModernFlyouts Wiki! 👋
 
-## This wiki includes information and guides regarding how to use the app and customize it your way.
+**Welcome aboard the ship, mate! Thanks for trying this app out!**
 
-### Welcome aboard the ship, mate! Thanks for trying this app out!
-### This app has developed and evolved from contributions by people like you. We are always looking forward for more and more ideas and suggestions to make the app better than ever!
-ᅠᅠ
+If you are new and want to learn about the overview, abilities or functionalities and features of this application, then please take a look at our **[README](https://github.com/ShankarBUS/ModernFlyouts/blob/main/README.md)** (you may gain some basic insights of this application on there, you can come back here afterwards)
 
+This **Wiki** includes **information**, **guides** and **How-Tos** regarding this application
 
-* To get started with this app, click [here](https://github.com/ShankarBUS/ModernFlyouts/wiki/Setup) to get to the setup process.
+This app has evolved and been improved over time due to contributions by people like **you!**
 
-* Or, click [here](https://github.com/ShankarBUS/ModernFlyouts/wiki/Setup) to see how to get to the settings menu and get to know what means what.
+We are always looking forward for more and more ideas and new suggestions to make the app better than ever!
 
-ᅠᅠ
-ᅠᅠ
-ᅠᅠ
-ᅠᅠ
-ᅠᅠ
+To get started with this application, we recommend you to take a look at our [installation procedure here](https://github.com/ShankarBUS/ModernFlyouts/blob/main/README.md#installation).
 
-
-Note : This wiki is still a work in progress. Information might be missing here and there.
-
+> Note: This Wiki is a work in progress. Information might be missing here and there.
