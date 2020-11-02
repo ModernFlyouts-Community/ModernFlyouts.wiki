@@ -1,5 +1,5 @@
 # Introduction
-Oh, so you did not know that this app offers settings? No problem. This page will guide you how to access it and customize the flyouts your way.
+Oh, you did not know that this app offers settings? No problem. This page will guide you how to access it and customize the flyouts your way.
 
 # To get to the settings menu-
 
