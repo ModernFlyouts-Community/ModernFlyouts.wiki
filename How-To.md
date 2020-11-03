@@ -13,18 +13,18 @@ To do the uninstallation of the app properly, follow these steps before doing it
     - Find this app's entry on the **Start menu** or search it on the **Windows Search** bar
     - If you used the Start Menu to find the app entry, right click on it to bring up the context menu.
     - You may see options called **"Restore legacy flyout"** or **"Exit"** (it may show different thing if have changed the app's language).
-    - Click on any one of them and you're done! You can proceed to **"[b](https://github.com/ShankarBUS/ModernFlyouts/wiki/How-To/_edit#b-actual-uninstallation)"**
+    - Click on any one of them and you're done! You can proceed to **"[b](https://github.com/ShankarBUS/ModernFlyouts/wiki/How-To#b-actual-uninstallation)"**
 
 - Method 2 (From the system tray area)
     - If have the tray icon setting enabled on ModernFlyouts' Setting, you may see our app's icon on the system tray area.
     - Right click on it to bring up the context menu.
-    - Click on **"Exit"** and you're done! Proceed to **"[b](https://github.com/ShankarBUS/ModernFlyouts/wiki/How-To/_edit#b-actual-uninstallation)"**
+    - Click on **"Exit"** and you're done! Proceed to **"[b](https://github.com/ShankarBUS/ModernFlyouts/wiki/How-To#b-actual-uninstallation)"**
 
 #### b. Actual "Uninstallation"
 
 From here on, the actual uninstallation is similar to normal UWP/Store application. You can use the **Start Menu**, **Windows Search** or the **Apps & Features** page on Windows Settings (Note that this app won't be shown in the **Programs & Features** page of Control Panel so the former mentioned methods are the only way). You may also use some 3rd party uninstallers for this purpose but we recommend using the Windows provided methods.
 
-**"So, what if I [forgot/skipped/didn't know about] step 'a'?"** you may ask. We got you covered! See the next section's **[step 'a'](https://github.com/ShankarBUS/ModernFlyouts/wiki/How-To/_edit#a-stop-using-this-app-uninstall-it-and-live-with-the-ugly-old-one)**
+**"So, what if I [forgot/skipped/didn't know about] step 'a'?"** you may ask. We got you covered! See the next section's **[step 'a'](https://github.com/ShankarBUS/ModernFlyouts/wiki/How-To#a-stop-using-this-app-uninstall-it-and-live-with-the-ugly-old-one)**
 
 ### 2. How to recover ModernFlyouts if it's crashed?
 
@@ -32,7 +32,7 @@ You can do 2 things from here:
 #### a. Stop using this app, uninstall it and live with the ugly old one
 (Just Kidding! We work hard to solve bugs and prevent them from happening in the future)
 
-If you are concerned about the safety of your system, you can restore legacy flyout by following [**step 'a'** of the first section](https://github.com/ShankarBUS/ModernFlyouts/wiki/How-To/_edit#a-pre-uninstallation-procedures).
+If you are concerned about the safety of your system, you can restore legacy flyout by following [**step 'a'** of the first section](https://github.com/ShankarBUS/ModernFlyouts/wiki/How-To#a-pre-uninstallation-procedures).
 
 If that doesn't work, just restart your operating system lol (the Ol' Reliable). You can also restart just the Windows Explorer (`explorer.exe`) without rebooting the whole OS.
 
@@ -42,4 +42,4 @@ If you are willing for us to improve this app, then you can file a new [bug repo
 
 ### 3. How to recover the built-in flyouts?
 
-No fear, just follow the [**step 'a'** of the first section](https://github.com/ShankarBUS/ModernFlyouts/wiki/How-To/_edit#a-pre-uninstallation-procedures).
+No fear, just follow the [**step 'a'** of the first section](https://github.com/ShankarBUS/ModernFlyouts/wiki/How-To#a-pre-uninstallation-procedures).
