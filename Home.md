@@ -11,3 +11,5 @@ This app has evolved and been improved over time due to contributions by people 
 We are always looking forward for more and more ideas and new suggestions to make the app better than ever!
 
 To get started with this application, we recommend you to take a look at our [installation procedure here](https://github.com/ShankarBUS/ModernFlyouts/blob/main/README.md#installation).
+
+To get started with this Wiki (I know that's why you came here), you can use this side bar ➡ to navigate the Wiki
