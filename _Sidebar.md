@@ -1,4 +1,4 @@
 # [Home](https://github.com/ShankarBUS/ModernFlyouts/wiki)
-- ## [[How To]]
+- ## [[How Tos]]
 - ## Technical details
     - ### [[The Settings window]]
