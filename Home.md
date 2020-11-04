@@ -12,4 +12,4 @@ We are always looking forward for more and more ideas and new suggestions to mak
 
 **To get started with this application**, we recommend you to take a look at our [installation procedure here](https://github.com/ShankarBUS/ModernFlyouts/blob/main/README.md#installation).
 
-**To get started with this Wiki** _(I know that's why you came here)_, you can use this side bar ➡ to navigate the Wiki
+**To get started with this Wiki** _(I know that's why you came here)_, you can use the navigation bar of this Wiki to navigate.
