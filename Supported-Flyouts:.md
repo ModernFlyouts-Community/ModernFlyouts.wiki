@@ -7,11 +7,10 @@
 ## Lock Keys
 
 ## Airplane Mode:
-![](https://github.com/ShankarBUS/ModernFlyouts/blob/main/docs/images/Airplane_On.png)
 
 <table>
-   <tr>
-    <td valign="center" halign="center"><img src="docs/images/Airplane_On.png"></td>
+  <tr>
+    <td valign="center" halign="center"><![](https://github.com/ShankarBUS/ModernFlyouts/blob/main/docs/images/Airplane_On.png)></td>
     <td halign="center" valign="center"><h4>Replaces:</h4></td>
     <td valign="center" halign="center"><img src="docs/images/Airplane_Old.png"></td>
   </tr>
