@@ -6,6 +6,9 @@
 
 ## Lock Keys
 
+## Airplane Mode:
+![](https://github.com/ShankarBUS/ModernFlyouts/blob/main/docs/images/Airplane_On.png)
+
 
 # Future:
 
