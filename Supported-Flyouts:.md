@@ -22,3 +22,5 @@
 ![image](https://user-images.githubusercontent.com/35312698/109786695-4de68100-7c72-11eb-9426-5ff7d6b46f5f.png)
 
 See [HERE](https://github.com/ModernFlyouts-Community/ModernFlyouts/issues/352)
+
+https://twitter.com/sam_samudroid?lang=en
