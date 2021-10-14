@@ -3,6 +3,8 @@
 ## Audio Flyout
 ![](https://github.com/ShankarBUS/ModernFlyouts/blob/main/docs/images/Audio.png)
 
+Future ideas:
+https://medium.com/@TheCubeOnFire/fluent-media-flyout-for-winglows-3411865978b5
 ## Media Flyout
 ![](https://github.com/ShankarBUS/ModernFlyouts/blob/main/docs/images/Audio_Session_Music_NoTop.png)
 
